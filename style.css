@@ -1,0 +1,91 @@
+/* Personal Seguridad demo styles */
+:root {
+  --brand: #00aaff;
+  --brand-dark: #008ecc;
+  --footer: #002b45;
+  --bg: #f2f6fa;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  margin: 0;
+  padding-bottom: 120px; /* space for fixed footer */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ps-header {
+  background: var(--brand);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.ps-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ps-header img {
+  height: 40px;
+}
+
+.ps-header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.form-container {
+  max-width: 520px;
+  margin: 40px auto;
+  border-radius: 16px;
+}
+
+.btn-primary {
+  background: var(--brand);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: var(--brand-dark);
+}
+
+.ps-footer {
+  background: var(--footer);
+  color: #fff;
+  padding: 15px 10px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+}
+
+.ps-footer a {
+  color: var(--brand);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.ps-footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  font-size: 22px;
+  margin: 0 8px;
+  color: #fff;
+  transition: color 0.2s ease-in-out;
+}
+
+.social-icons a:hover {
+  color: var(--brand);
+}
