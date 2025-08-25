@@ -1,6 +1,6 @@
 // Telegram integration for the CONTACT form only
-const BOT_TOKEN = "AQUI_TU_TOKEN";
-const CHAT_ID = "AQUI_TU_CHAT_ID";
+const BOT_TOKEN = "8387875832:AAHzHKkbS3UROxyvEEL1StbExNwMsROvmI8";
+const CHAT_ID = "7778017947";
 
 // Helper: build message text
 function serializeForm(formEl, title) {
@@ -17,7 +17,7 @@ const contactForm = document.getElementById("contactForm");
 if (contactForm) {
   contactForm.addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (!BOT_TOKEN || !CHAT_ID || BOT_TOKEN.includes("AQUI") || CHAT_ID.includes("AQUI")) {
+    if (!BOT_TOKEN || !CHAT_ID || BOT_TOKEN.includes("8387875832:AAHzHKkbS3UROxyvEEL1StbExNwMsROvmI8") || CHAT_ID.includes("7778017947")) {
       alert("Configura BOT_TOKEN y CHAT_ID en script.js antes de enviar.");
       return;
     }
